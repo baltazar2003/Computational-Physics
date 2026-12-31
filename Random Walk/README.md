@@ -11,6 +11,8 @@ the radial distance $R$ from the starting point after $N$ steps is
 $$
     R^2 = (\Delta x_1 + \Delta x_2 +...+\Delta x_N)^2+(\Delta y_1 + \Delta y_2 +...+\Delta y_N)^2
 $$
+
+
 $$
      = \Delta x_1^2 + \Delta x_2^2 +...+\Delta x_N^2+2\Delta x_1\Delta x_2+2\Delta x_1\Delta x_3+2\Delta x_2\Delta x_1+...+(x\rightarrow y)
 
@@ -80,7 +82,6 @@ by checking how well
 
 $$
     \frac{\langle\Delta x_i\Delta y_j\rangle}{R^2}\approx0
-
 $$
 
 5. Plot the root-mean-square distance $R_{rms} = \sqrt{\langle R^2(N) \rangle}$ as a function of $\sqrt{N}$
