@@ -1,9 +1,11 @@
 ## Theory
 An artificial walker takes $N$ sequential
 steps with the direction of each step independent of the direction of the previous step.
+
 $$
     (\Delta x_1,\Delta y_1), \ (\Delta x_2,\Delta y_2),\  ...\ ,(\Delta x_N,\Delta y_N)
 $$
+
 the radial distance $R$ from the starting point after $N$ steps is
 $$
     R^2 = (\Delta x_1 + \Delta x_2 +...+\Delta x_N)^2+(\Delta y_1 + \Delta y_2 +...+\Delta y_N)^2
