@@ -15,7 +15,6 @@ $$
 
 $$
     = \Delta x_1^2 + \Delta x_2^2 +...+\Delta x_N^2+2\Delta x_1\Delta x_2+2\Delta x_1\Delta x_3+2\Delta x_2\Delta x_1+...+(x\rightarrow y)
-
 $$
 
 applying the expected value operator, since 
